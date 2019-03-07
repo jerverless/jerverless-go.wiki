@@ -11,12 +11,12 @@ This is a centralized area for managing and testing multiple serverless function
 Some functionalities of this component are,
 
 - Deploying new functions 
-- Controlling, Testing and Monitoring each functions
+- Controlling, Testing and Monitoring each function
 - Dashboard 
 
 ### 3. CLI
 
-Boilerplate code provider for many supported languages. Proposed commands are
+Boilerplate code provider for many supported languages. Proposed commands are,
 
 - `jerverless create`
 - `jerverless invoke`
