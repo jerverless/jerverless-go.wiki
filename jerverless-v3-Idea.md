@@ -1,4 +1,4 @@
-Jerverless v3.0 will be a complete golang re-write of jerverless Java version and also specially with following components.
+Jerverless v3.0 will be a complete golang re-write of jerverless v2.0 (Java) and also specially with following components.
 
 ### 1. Server Instance
 
